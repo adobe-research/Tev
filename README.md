@@ -6,6 +6,8 @@ Nanyun Peng<sup>2</sup>, Kai-Wei Chang<sup>2</sup>, Yong Jae Lee<sup>1</sup><br>
 <sup>1</sup>Adobe Research &nbsp;&nbsp; <sup>2</sup>University of California, Los Angeles
 </p>
 
+<p align="center"><b>ICLR 2027</b></p>
+
 <p align="center">
 <a href="https://arxiv.org/abs/2610.18868">📄 Paper</a> &nbsp;·&nbsp;
 <a href="https://tev-agent.github.io/">🌐 Website &amp; Demo</a> &nbsp;·&nbsp;
@@ -344,13 +346,12 @@ PRESET=27b MODEL_PATH=/path/to/Tev-27B bash scripts/eval/eval_tb21.sh    # 27B: 
 ## Citation
 
 ```bibtex
-@misc{hu2026tev,
-  title         = {{Tev}: Scaling Long-Horizon Agentic Environments with Dense Progress Rewards},
-  author        = {Hu, Wenbo and Pramanick, Shraman and Singh, Krishna Kumar and
-                   Peng, Nanyun and Chang, Kai-Wei and Lee, Yong Jae},
-  year          = {2026},
-  eprint        = {2610.18868},
-  archivePrefix = {arXiv}
+@inproceedings{hu2027tev,
+  title     = {{Tev}: Scaling Long-Horizon Agentic Environments with Dense Progress Rewards},
+  author    = {Hu, Wenbo and Pramanick, Shraman and Singh, Krishna Kumar and
+               Peng, Nanyun and Chang, Kai-Wei and Lee, Yong Jae},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
 }
 ```
 
